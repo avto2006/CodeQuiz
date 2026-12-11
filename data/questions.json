@@ -1,0 +1,2504 @@
+[
+  {
+    "id": "q1",
+    "difficulty": "EASY",
+    "codeSnippet": "String s1 \u003d \"Hello\"; String s2 \u003d \"Hello\"; System.out.println(s1 \u003d\u003d s2);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "Null"
+    ],
+    "correctIndex": 0,
+    "explanation": "Literals are interned."
+  },
+  {
+    "id": "q2",
+    "difficulty": "EASY",
+    "codeSnippet": "Set\u003cString\u003e set \u003d new _____\u003c\u003e();",
+    "options": [
+      "List",
+      "Map",
+      "Set",
+      "Queue"
+    ],
+    "correctIndex": 0,
+    "explanation": "Set has no duplicates."
+  },
+  {
+    "id": "q3",
+    "difficulty": "EASY",
+    "codeSnippet": "int x \u003d list.get(i);",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "O(1) random access."
+  },
+  {
+    "id": "q4",
+    "difficulty": "EASY",
+    "codeSnippet": "public _____ void display() {}",
+    "options": [
+      "static",
+      "final",
+      "private",
+      "abstract"
+    ],
+    "correctIndex": 0,
+    "explanation": "Final prevents override."
+  },
+  {
+    "id": "q5",
+    "difficulty": "EASY",
+    "codeSnippet": "private boolean active;",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boolean default is false."
+  },
+  {
+    "id": "q6",
+    "difficulty": "EASY",
+    "codeSnippet": "_____ my_func(): pass",
+    "options": [
+      "function",
+      "def",
+      "fun",
+      "define"
+    ],
+    "correctIndex": 0,
+    "explanation": "Uses def."
+  },
+  {
+    "id": "q7",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "long c \u003d nums.stream().filter(n -\u003e n%2\u003d\u003d0).count();",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Count is 2."
+  },
+  {
+    "id": "q8",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "// Singleton",
+    "options": [
+      "Factory",
+      "Observer",
+      "Singleton",
+      "Builder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Singleton restricts instances."
+  },
+  {
+    "id": "q9",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "private volatile boolean run;",
+    "options": [
+      "Locks",
+      "Visibility",
+      "GC",
+      "Immutability"
+    ],
+    "correctIndex": 0,
+    "explanation": "Memory visibility."
+  },
+  {
+    "id": "q10",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "console.log(typeof null);",
+    "options": [
+      "\"undefined\"",
+      "\"null\"",
+      "\"object\"",
+      "\"number\""
+    ],
+    "correctIndex": 0,
+    "explanation": "Returns object."
+  },
+  {
+    "id": "q11",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "Stream.of(\"a\")._____",
+    "options": [
+      "map()",
+      "filter()",
+      "peek()",
+      "collect()"
+    ],
+    "correctIndex": 0,
+    "explanation": "collect() is terminal."
+  },
+  {
+    "id": "q12",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "Optional\u003cUser\u003e u \u003d find();",
+    "options": [
+      "Speed",
+      "Avoiding NPE",
+      "Mapping",
+      "Threads"
+    ],
+    "correctIndex": 0,
+    "explanation": "Avoids NPE."
+  },
+  {
+    "id": "q13",
+    "difficulty": "HARD",
+    "codeSnippet": "try(R r \u003d new R()){throw new E();}",
+    "options": [
+      "Discarded",
+      "Main suppressed",
+      "Close suppressed",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "Close exception added as suppressed."
+  },
+  {
+    "id": "q14",
+    "difficulty": "HARD",
+    "codeSnippet": "Runnable r \u003d () -\u003e System.out.println(val);",
+    "options": [
+      "Heap allocation",
+      "Stack frame",
+      "Metaspace",
+      "Registers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heap-allocated if captured."
+  },
+  {
+    "id": "q15",
+    "difficulty": "HARD",
+    "codeSnippet": "// Quicksort",
+    "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Degrades to O(n^2)."
+  },
+  {
+    "id": "q16",
+    "difficulty": "HARD",
+    "codeSnippet": "BiPredicate\u003cT,U\u003e",
+    "options": [
+      "BiFunction",
+      "BiPredicate",
+      "BinaryOperator",
+      "BiConsumer"
+    ],
+    "correctIndex": 0,
+    "explanation": "BiPredicate takes two args."
+  },
+  {
+    "id": "q17",
+    "difficulty": "HARD",
+    "codeSnippet": "private transient String pwd;",
+    "options": [
+      "Encrypts",
+      "Skip serialization",
+      "Thread-safe",
+      "Volatile"
+    ],
+    "correctIndex": 0,
+    "explanation": "Skips serialization."
+  },
+  {
+    "id": "q18",
+    "difficulty": "HARD",
+    "codeSnippet": "// Dijkstra",
+    "options": [
+      "O(E + V log V)",
+      "O(V^2)",
+      "O(E log V)",
+      "O(V log E)"
+    ],
+    "correctIndex": 0,
+    "explanation": "O(E + V log V)."
+  },
+  {
+    "id": "ai-ca69c050",
+    "category": "Java Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cString\u003e list \u003d List.of(\"apple\", \"banana\", \"cherry\");\nlong count \u003d list.stream().filter(s -\u003e s.startsWith(\"a\")).count();\nSystem.out.println(count);",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "ფილტრი ირჩევს მხოლოდ იმ ელემენტებს, რომლებიც იწყება ასო \u0027ა\u0027-თი (ინგლისური \u0027a\u0027). სიიდან ეს პირობა მხოლოდ სიტყვას \u0027apple\u0027 აკმაყოფილებს, ამიტომ მათი რაოდენობა არის 1."
+  },
+  {
+    "id": "ai-39cf24f5",
+    "category": "Java Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cInteger\u003e numbers \u003d List.of(1, 2, 3, 4);\nint sum \u003d numbers.stream().reduce(0, (a, b) -\u003e a + b);\nSystem.out.println(sum);",
+    "options": [
+      "0",
+      "6",
+      "10",
+      "24"
+    ],
+    "correctIndex": 2,
+    "explanation": "reduce მეთოდი იყენებს საწყის მნიშვნელობას 0 და ამრავლებს ან ამატებს ელემენტებს. 1 + 2 + 3 + 4 ჯამი უდრის 10-ს."
+  },
+  {
+    "id": "ai-c2ffa35b",
+    "category": "Java Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cString\u003e names \u003d List.of(\"Anna\", \"Bob\", \"Charlie\");\nboolean result \u003d names.stream().allMatch(s -\u003e s.length() \u003e 2);\nSystem.out.println(result);",
+    "options": [
+      "true",
+      "false",
+      "NullPointerException",
+      "컴პილირების შეცდომა"
+    ],
+    "correctIndex": 0,
+    "explanation": "allMatch მეთოდი აბრუნებს true-ს მხოლოდ მაშინ, როდესაც ნაკადის ყველა ელემენტი აკმაყოფილებს პირობას. ყველა სახელის სიგრძე მეტია 2-ზე, ამიტომ პასუხია true."
+  },
+  {
+    "id": "ai-1b0121b9",
+    "category": "Java Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cString\u003e words \u003d List.of(\"java\", \"stream\", \"api\");\nList\u003cString\u003e result \u003d words.stream().map(String::toUpperCase).collect(Collectors.toList());\nSystem.out.println(result.get(0));",
+    "options": [
+      "java",
+      "JAVA",
+      "Stream",
+      "API"
+    ],
+    "correctIndex": 1,
+    "explanation": "map მეთოდი გარდაქმნის თითოეულ ელემენტს მითითებული ფუნქციის გამოყენებით. String::toUpperCase აქცევს სიტყვებს დიდი ასოებით, შესაბამისად ინდექსზე 0 იქნება \u0027JAVA\u0027."
+  },
+  {
+    "id": "ai-741913ae",
+    "category": "Java Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "Stream\u003cInteger\u003e stream \u003d Stream.of(5, 10, 15);\nOptional\u003cInteger\u003e max \u003d stream.max(Integer::compareTo);\nSystem.out.println(max.orElse(0));",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "max მეთოდი აბრუნებს Optional-ს, რომელიც შეიცავს ნაკადის მაქსიმალურ ელემენტს. მოცემულ ციფრებს შორის მაქსიმალური არის 15."
+  },
+  {
+    "id": "ai-4b47889c",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Animal { void sound() { System.out.print(\"Animal\"); } } class Dog extends Animal { void sound() { System.out.print(\"Dog\"); } } public class Test { public static void main(String[] args) { Animal a \u003d new Dog(); a.sound(); } }",
+    "options": [
+      "Dog",
+      "Animal",
+      "컴파일 ერორი",
+      "运行时 ერორი"
+    ],
+    "correctIndex": 0,
+    "explanation": "დინამიური პოლიმორფიზმის დროს მეთოდის გამოძახება ხდება რეალური ობიექტის ტიპის მიხედვით, რომელიც ამ შემთხვევაში არის Dog."
+  },
+  {
+    "id": "ai-e6de7129",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Parent { static void show() { System.out.print(\"Parent\"); } } class Child extends Parent { static void show() { System.out.print(\"Child\"); } } public class Test { public static void main(String[] args) { Parent p \u003d new Child(); p.show(); } }",
+    "options": [
+      "Child",
+      "Parent",
+      "კომპილაციის შეცდომა",
+      "არაფერს ბეჭდავს"
+    ],
+    "correctIndex": 1,
+    "explanation": "სტატიკური მეთოდები არ ექვემდებარება გადაფარვას (overriding), არამედ ხდება მათი დამალვა (hiding). გამოძახება ხდება ცვლადის ტიპის მიხედვით, რომელიც არის Parent."
+  },
+  {
+    "id": "ai-36e4d368",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "interface A { default void print() { System.out.print(\"A\"); } } interface B { default void print() { System.out.print(\"B\"); } } class C implements A, B { public void print() { A.super.print(); } } public class Test { public static void main(String[] args) { new C().print(); } }",
+    "options": [
+      "B",
+      "კომპილაციის შეცდომა",
+      "A",
+      "AB"
+    ],
+    "correctIndex": 2,
+    "explanation": "კლასი C ახდენს ინტერფეისების იმპლემენტაციას და მითითებულია A.super.print(), რის გამოც ეკრანზე იბეჭდება ზუსტად A."
+  },
+  {
+    "id": "ai-732a0a3b",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Box\u003cT\u003e { T t; void set(T t) { this.t \u003d t; } T get() { return t; } } public class Test { public static void main(String[] args) { Box\u003cString\u003e box \u003d new Box\u003c\u003e(); box.set(\"Hello\"); System.out.print(box.get()); } }",
+    "options": [
+      "Object",
+      "კომპილაციის შეცდომა",
+      "Hello",
+      "null"
+    ],
+    "correctIndex": 2,
+    "explanation": "ჯენერიკების გამოყენებით კლასი Box მუშაობს ტიპსუნარიანად. გადაცემული სტრიქონი \"Hello\" წარმატებით ინახება და ბრუნდება."
+  },
+  {
+    "id": "ai-bfecf43d",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "abstract class Shape { abstract void draw(); } public class Test { public static void main(String[] args) { Shape s \u003d new Shape() { void draw() { System.out.print(\"Circle\"); } }; s.draw(); } }",
+    "options": [
+      "კომპილაციის შეცდომა",
+      "Circle",
+      "Shape",
+      "运行时 შეცდომა"
+    ],
+    "correctIndex": 1,
+    "explanation": "გამოყენებულია ანონიმური შიდა კლასი აბსტრაქტული კლასის განსატვირთად, რომელიც აბრუნებს სწორ შედეგს - Circle."
+  },
+  {
+    "id": "ai-6c20404f",
+    "category": "String Pool",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "String s1 \u003d \"Java\";\nString s2 \u003d new String(\"Java\").intern();\nSystem.out.println(s1 \u003d\u003d s2);",
+    "options": [
+      "true",
+      "false",
+      "컴파일 ერორი",
+      "NullPointerException"
+    ],
+    "correctIndex": 0,
+    "explanation": "intern() მეთოდი აბრუნებს მითითებას სტრიქონზე String Pool-იდან. რადგან \"Java\" უკვე არსებობს პულში, s1 და s2 უთითებენ ზუსტად იმავე ობიექტს მეხსიერებაში."
+  },
+  {
+    "id": "ai-bd2be708",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cString\u003e list \u003d List.of(\"A\", \"B\", \"C\");\nlist.set(1, \"D\");\nSystem.out.println(list.get(1));",
+    "options": [
+      "B",
+      "D",
+      "UnsupportedOperationException",
+      "NullPointerException"
+    ],
+    "correctIndex": 2,
+    "explanation": "List.of() მეთოდით შექმნილი კოლექცია არის მკაცრად უცვლელი (immutable). მასში ელემენტების შეცვლა, დამატება ან წაშლა იწვევს UnsupportedOperationException გამონაკლისს."
+  },
+  {
+    "id": "ai-5250364c",
+    "category": "Streams",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "long count \u003d Stream.of(\"apple\", \"banana\", \"cherry\")\n    .filter(s -\u003e s.startsWith(\"a\"))\n    .count();\nSystem.out.println(count);",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "filter მეთოდი ტოვებს მხოლოდ იმ სტრიქონებს, რომლებიც იწყება ასო \u0027ა\u0027-თი (მხოლოდ \"apple\"). count() აბრუნებს ასეთი ელემენტების რაოდენობას, რაც უდრის 1-ს."
+  },
+  {
+    "id": "ai-db9e5656",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Parent {\n    static void test() { System.out.print(\"P\"); }\n}\nclass Child extends Parent {\n    static void test() { System.out.print(\"C\"); }\n}\nParent p \u003d new Child();\np.test();",
+    "options": [
+      "C",
+      "P",
+      "კომპილირების შეცდომა",
+      "Run-time გამონაკლისი"
+    ],
+    "correctIndex": 1,
+    "explanation": "სტატიკური მეთოდები არ ექვემდებარება პოლიმორფიზმს (method overriding). მეთოდის გამოძახება წყდება ცვლადის ტიპის მიხედვით, რომელიც აქ არის Parent, ამიტომ იბეჭდება \u0027P\u0027."
+  },
+  {
+    "id": "ai-51397967",
+    "category": "Exceptions",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "try {\n    int x \u003d 10 / 0;\n} catch (ArithmeticException e) {\n    System.out.print(\"Catch\");\n} finally {\n    System.out.print(\"Finally\");\n}",
+    "options": [
+      "Catch",
+      "Finally",
+      "CatchFinally",
+      "ArithmeticException"
+    ],
+    "correctIndex": 2,
+    "explanation": "ათზე ნულზე გაყოფა იწვევს ArithmeticException-ს, რომელიც იჭერება catch ბლოკით (იბეჭდება Catch), ხოლო finally ბლოკი შესრულდება ყოველთვის (იბეჭდება Finally)."
+  },
+  {
+    "id": "ai-db382df6",
+    "category": "String Pool",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "String s1 \u003d \"Hello\";\nString s2 \u003d new String(\"Hello\");\nString s3 \u003d s2.intern();\nSystem.out.println(s1 \u003d\u003d s3);",
+    "options": [
+      "true",
+      "false",
+      "Compilation Error",
+      "NullPointerException"
+    ],
+    "correctIndex": 0,
+    "explanation": "მეთოდი intern() აბრუნებს სტრიქონს String Pool-დან. ვინაიდან s1 და intern() მიუთითებენ პულში არსებულ ზუსტად იმავე ობიექტზე, შედარება true-ს აბრუნებს."
+  },
+  {
+    "id": "ai-09739352",
+    "category": "Streams",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cString\u003e list \u003d List.of(\"a\", \"b\", \"c\");\nlong count \u003d list.stream().filter(s -\u003e s.compareTo(\"b\") \u003e 0).count();\nSystem.out.println(count);",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "compareTo მეთოდის მიხედვით მხოლოდ \"c\" არის \"b\"-ზე მეტი, ამიტომ ფილტრს გაივლის მხოლოდ ერთი ელემენტი და count იქნება 1."
+  },
+  {
+    "id": "ai-1e7e9e43",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "Set\u003cInteger\u003e set \u003d new TreeSet\u003c\u003e();\nset.add(3);\nset.add(1);\nset.add(2);\nSystem.out.println(set);",
+    "options": [
+      "[3, 1, 2]",
+      "[1, 2, 3]",
+      "[3, 2, 1]",
+      "გაურკვეველი თანმიმდევრობა"
+    ],
+    "correctIndex": 1,
+    "explanation": "TreeSet ავტომატურად აწყობს ელემენტებს ზრდადი თანმიმდევრობით (natural ordering), ამიტომ გამოტანა იქნება [1, 2, 3]."
+  },
+  {
+    "id": "ai-92fa082e",
+    "category": "Exceptions",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "try {\n    int x \u003d 10 / 0;\n} catch (ArithmeticException e) {\n    System.out.print(\"A\");\n} finally {\n    System.out.print(\"B\");\n}",
+    "options": [
+      "A",
+      "B",
+      "AB",
+      "BA"
+    ],
+    "correctIndex": 2,
+    "explanation": "ნულზე გაყოფა იწვევს ArithmeticException-ს, რომელიც იჭერება catch ბლოკით და იბეჭდება \"A\", ხოლო finally ბლოკი ყოველთვის შესრულდება და ამატებს \"B\"-ს."
+  },
+  {
+    "id": "2f4526d3-b7da-4878-be22-5c0f33e88fee",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var list \u003d List.of(1, 2, 3, 4, 5, 6);\nlong cnt \u003d list.stream().filter(n -\u003e n % 2 \u003d\u003d 0).count();\nSystem.out.println(cnt);\n// #7",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "ლუწი რიცხვებია 2, 4 და 6 — სულ 3 ელემენტი."
+  },
+  {
+    "id": "4faa0fc3-5049-49f9-9fec-679b06692cc0",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var res \u003d List.of(\"java\", \"api\", \"code\").stream()\n    .map(String::length)\n    .reduce(0, Integer::sum);\nSystem.out.println(res);\n// #8",
+    "options": [
+      "7",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "სიგრძეებია 4 + 3 + 4 \u003d 11."
+  },
+  {
+    "id": "f8ed3936-4049-4cdc-8ee2-8691713ddfd4",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var first \u003d List.of(\"a\", \"bb\", \"ccc\").stream()\n    .filter(s -\u003e s.length() \u003e 1)\n    .findFirst()\n    .orElse(\"none\");\nSystem.out.println(first);\n// #9",
+    "options": [
+      "a",
+      "bb",
+      "ccc",
+      "none"
+    ],
+    "correctIndex": 1,
+    "explanation": "პირველი სტრიქონი 1-ზე მეტი სიგრძით არის \"bb\"."
+  },
+  {
+    "id": "62384f2f-7ee5-4a1e-a30f-022ab7ffafa1",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var out \u003d List.of(10, 20, 30).stream()\n    .skip(1)\n    .limit(1)\n    .toList();\nSystem.out.println(out);\n// #10",
+    "options": [
+      "[10]",
+      "[20]",
+      "[30]",
+      "[20, 30]"
+    ],
+    "correctIndex": 1,
+    "explanation": "skip(1) ტოვებს 10-ს, ხოლო limit(1) იღებს მხოლოდ [20]-ს."
+  },
+  {
+    "id": "c04ed997-d21e-4654-ab03-3c21e3b9931b",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "record Pt(int x, int y) {}\nPt p \u003d new Pt(3, 4);\nSystem.out.println(p.x() + p.y());\n// #1",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "Error"
+    ],
+    "correctIndex": 2,
+    "explanation": "Record-ის accessor მეთოდებია x() და y(); 3 + 4 \u003d 7."
+  },
+  {
+    "id": "0206d0f0-0896-4d99-862e-0f1107822a1b",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "class A { String tag() { return \"A\"; } }\nclass B extends A { @Override String tag() { return \"B\"; } }\nA ref \u003d new B();\nSystem.out.println(ref.tag());\n// #2",
+    "options": [
+      "A",
+      "B",
+      "AB",
+      "Runtime Error"
+    ],
+    "correctIndex": 1,
+    "explanation": "Runtime პოლიმორფიზმის გამო იძახება B-ს გადაფარული tag() მეთოდი."
+  },
+  {
+    "id": "6cdd5090-6201-4022-a08a-219a9927f1e3",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "interface CanRun { default String mode() { return \"FAST\"; } }\nclass Runner implements CanRun {}\nSystem.out.println(new Runner().mode());\n// #3",
+    "options": [
+      "FAST",
+      "null",
+      "Error",
+      "DEFAULT"
+    ],
+    "correctIndex": 0,
+    "explanation": "Runner იღებს interface-ის default მეთოდს \"FAST\"."
+  },
+  {
+    "id": "f65f64bf-a2d3-4c9a-9834-3999d31ca742",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "record Pt(int x, int y) {}\nPt p \u003d new Pt(3, 4);\nSystem.out.println(p.x() + p.y());\n// #4",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "Error"
+    ],
+    "correctIndex": 2,
+    "explanation": "Record-ის accessor მეთოდებია x() და y(); 3 + 4 \u003d 7."
+  },
+  {
+    "id": "e4935099-7832-4b3e-9a17-99591b8d61cc",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "class A { String tag() { return \"A\"; } }\nclass B extends A { @Override String tag() { return \"B\"; } }\nA ref \u003d new B();\nSystem.out.println(ref.tag());\n// #5",
+    "options": [
+      "A",
+      "B",
+      "AB",
+      "Runtime Error"
+    ],
+    "correctIndex": 1,
+    "explanation": "Runtime პოლიმორფიზმის გამო იძახება B-ს გადაფარული tag() მეთოდი."
+  },
+  {
+    "id": "dc5bd6f4-24b6-4439-967f-498b51eeaaf8",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "interface CanRun { default String mode() { return \"FAST\"; } }\nclass Runner implements CanRun {}\nSystem.out.println(new Runner().mode());\n// #6",
+    "options": [
+      "FAST",
+      "null",
+      "Error",
+      "DEFAULT"
+    ],
+    "correctIndex": 0,
+    "explanation": "Runner იღებს interface-ის default მეთოდს \"FAST\"."
+  },
+  {
+    "id": "50043050-20bd-4e88-9477-43e9043965a7",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "record Pt(int x, int y) {}\nPt p \u003d new Pt(3, 4);\nSystem.out.println(p.x() + p.y());\n// #7",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "Error"
+    ],
+    "correctIndex": 2,
+    "explanation": "Record-ის accessor მეთოდებია x() და y(); 3 + 4 \u003d 7."
+  },
+  {
+    "id": "a2042698-e437-40ed-838f-11c14164060c",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "class A { String tag() { return \"A\"; } }\nclass B extends A { @Override String tag() { return \"B\"; } }\nA ref \u003d new B();\nSystem.out.println(ref.tag());\n// #8",
+    "options": [
+      "A",
+      "B",
+      "AB",
+      "Runtime Error"
+    ],
+    "correctIndex": 1,
+    "explanation": "Runtime პოლიმორფიზმის გამო იძახება B-ს გადაფარული tag() მეთოდი."
+  },
+  {
+    "id": "cf8760d5-d343-42e5-ac88-aa01ad9761ad",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "interface CanRun { default String mode() { return \"FAST\"; } }\nclass Runner implements CanRun {}\nSystem.out.println(new Runner().mode());\n// #9",
+    "options": [
+      "FAST",
+      "null",
+      "Error",
+      "DEFAULT"
+    ],
+    "correctIndex": 0,
+    "explanation": "Runner იღებს interface-ის default მეთოდს \"FAST\"."
+  },
+  {
+    "id": "382e276c-dd84-44f0-b018-b2e90f58e85a",
+    "category": "OOP",
+    "difficulty": "EASY",
+    "codeSnippet": "record Pt(int x, int y) {}\nPt p \u003d new Pt(3, 4);\nSystem.out.println(p.x() + p.y());\n// #10",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "Error"
+    ],
+    "correctIndex": 2,
+    "explanation": "Record-ის accessor მეთოდებია x() და y(); 3 + 4 \u003d 7."
+  },
+  {
+    "id": "str-01",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var res \u003d List.of(1, 2, 3, 4).stream().filter(x -\u003e x \u003e 2).count();\nSystem.out.println(res);",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "2-ზე მეტია 3 და 4 — სულ 2 ელემენტი."
+  },
+  {
+    "id": "str-02",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var res \u003d List.of(\"a\", \"bb\", \"ccc\").stream().map(String::length).toList();\nSystem.out.println(res.get(1));",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "bb"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"bb\"-ის სიგრძე არის 2."
+  },
+  {
+    "id": "str-03",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var res \u003d List.of(5, 10, 15).stream().limit(2).toList();\nSystem.out.println(res);",
+    "options": [
+      "[5]",
+      "[5, 10]",
+      "[10, 15]",
+      "[5, 10, 15]"
+    ],
+    "correctIndex": 1,
+    "explanation": "limit(2) აბრუნებს პირველ ორ ელემენტს."
+  },
+  {
+    "id": "str-04",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var res \u003d List.of(1, 2, 3).stream().skip(1).toList();\nSystem.out.println(res);",
+    "options": [
+      "[1]",
+      "[2, 3]",
+      "[1, 2]",
+      "[3]"
+    ],
+    "correctIndex": 1,
+    "explanation": "skip(1) ტოვებს პირველ ელემენტს და რჩება [2, 3]."
+  },
+  {
+    "id": "str-05",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "boolean b \u003d List.of(2, 4, 6).stream().allMatch(n -\u003e n % 2 \u003d\u003d 0);\nSystem.out.println(b);",
+    "options": [
+      "true",
+      "false",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "ყველა რიცხვი ლუწია, ამიტომ allMatch აბრუნებს true-ს."
+  },
+  {
+    "id": "str-06",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "var s \u003d List.of(\"hi\", \"java\").stream().findFirst().orElse(\"empty\");\nSystem.out.println(s);",
+    "options": [
+      "hi",
+      "java",
+      "empty",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "findFirst() პირველ ელემენტს \"hi\"-ს აბრუნებს."
+  },
+  {
+    "id": "str-07",
+    "category": "Stream API",
+    "difficulty": "EASY",
+    "codeSnippet": "int sum \u003d List.of(1, 2, 3, 4).stream().mapToInt(Integer::intValue).sum();\nSystem.out.println(sum);",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "1 + 2 + 3 + 4 \u003d 10."
+  },
+  {
+    "id": "str-08",
+    "category": "Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var res \u003d List.of(3, 1, 2, 2).stream().distinct().sorted().toList();\nSystem.out.println(res);",
+    "options": [
+      "[1, 2, 3]",
+      "[1, 2, 2, 3]",
+      "[3, 2, 1]",
+      "[1, 3]"
+    ],
+    "correctIndex": 0,
+    "explanation": "distinct() შლის დუბლიკატ 2-ს, sorted() ალაგებს ზრდადობით."
+  },
+  {
+    "id": "str-09",
+    "category": "Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "int val \u003d List.of(2, 3, 4).stream().reduce(1, (a, b) -\u003e a * b);\nSystem.out.println(val);",
+    "options": [
+      "9",
+      "18",
+      "24",
+      "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "1 * 2 * 3 * 4 \u003d 24."
+  },
+  {
+    "id": "str-10",
+    "category": "Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var flat \u003d List.of(List.of(1, 2), List.of(3, 4)).stream()\n    .flatMap(List::stream).toList();\nSystem.out.println(flat.size());",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "flatMap აერთიანებს ორ სიას ერთ 4-ელემენტიან ნაკადში."
+  },
+  {
+    "id": "str-11",
+    "category": "Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "boolean none \u003d List.of(1, 3, 5).stream().noneMatch(x -\u003e x % 2 \u003d\u003d 0);\nSystem.out.println(none);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "არცერთი რიცხვი არ არის ლუწი -\u003e true."
+  },
+  {
+    "id": "str-12",
+    "category": "Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var map \u003d List.of(\"go\", \"java\", \"c\").stream()\n    .collect(java.util.stream.Collectors.groupingBy(String::length));\nSystem.out.println(map.get(4).size());",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "4-სიმბოლოიანი სიტყვა მხოლოდ \"java\"-ა."
+  },
+  {
+    "id": "str-13",
+    "category": "Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var res \u003d List.of(10, 20, 30, 40).stream()\n    .takeWhile(x -\u003e x \u003c 25).toList();\nSystem.out.println(res);",
+    "options": [
+      "[10, 20]",
+      "[10, 20, 30]",
+      "[10]",
+      "[]"
+    ],
+    "correctIndex": 0,
+    "explanation": "takeWhile ჩერდება 30-ზე, რადგან 30 \u003e\u003d 25."
+  },
+  {
+    "id": "str-14",
+    "category": "Stream API",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var res \u003d List.of(10, 20, 30, 40).stream()\n    .dropWhile(x -\u003e x \u003c 25).toList();\nSystem.out.println(res);",
+    "options": [
+      "[30, 40]",
+      "[20, 30, 40]",
+      "[40]",
+      "[10, 20]"
+    ],
+    "correctIndex": 0,
+    "explanation": "dropWhile აგდებს 10-ს და 20-ს, რჩება [30, 40]."
+  },
+  {
+    "id": "str-15",
+    "category": "Stream API",
+    "difficulty": "HARD",
+    "codeSnippet": "var list \u003d new java.util.ArrayList\u003c\u003e(List.of(1, 2));\nvar stream \u003d list.stream();\nlist.add(3);\nSystem.out.println(stream.count());",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "ConcurrentModificationException"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stream ოპერაციები terminal მომენტში სრულდება და ხედავს 3-ს."
+  },
+  {
+    "id": "str-16",
+    "category": "Stream API",
+    "difficulty": "HARD",
+    "codeSnippet": "var opt \u003d java.util.stream.Stream.\u003cString\u003eempty().findAny();\nSystem.out.println(opt.isPresent());",
+    "options": [
+      "false",
+      "true",
+      "NoSuchElementException",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "ცარიელ Stream-ზე findAny() აბრუნებს Optional.empty()-ს."
+  },
+  {
+    "id": "str-17",
+    "category": "Stream API",
+    "difficulty": "HARD",
+    "codeSnippet": "int x \u003d List.of(5, 10, 15).stream().reduce(100, (a, b) -\u003e a - b);\nSystem.out.println(x);",
+    "options": [
+      "70",
+      "130",
+      "100",
+      "-30"
+    ],
+    "correctIndex": 0,
+    "explanation": "100 - 5 - 10 - 15 \u003d 70."
+  },
+  {
+    "id": "str-18",
+    "category": "Stream API",
+    "difficulty": "HARD",
+    "codeSnippet": "var res \u003d java.util.stream.IntStream.range(1, 5).boxed().toList();\nSystem.out.println(res);",
+    "options": [
+      "[1, 2, 3, 4]",
+      "[1, 2, 3, 4, 5]",
+      "[0, 1, 2, 3, 4]",
+      "[2, 3, 4]"
+    ],
+    "correctIndex": 0,
+    "explanation": "range(1, 5) მოიცავს 1-დან 4-ის ჩათვლით რიცხვებს."
+  },
+  {
+    "id": "str-19",
+    "category": "Stream API",
+    "difficulty": "HARD",
+    "codeSnippet": "var res \u003d java.util.stream.IntStream.rangeClosed(1, 4).average().orElse(0);\nSystem.out.println(res);",
+    "options": [
+      "2.5",
+      "2.0",
+      "3.0",
+      "10.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "(1 + 2 + 3 + 4) / 4 \u003d 2.5."
+  },
+  {
+    "id": "str-20",
+    "category": "Stream API",
+    "difficulty": "HARD",
+    "codeSnippet": "long c \u003d List.of(\"a\", \"b\", \"a\").stream().peek(s -\u003e {}).distinct().count();\nSystem.out.println(c);",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "უნიკალური მნიშვნელობებია \"a\" და \"b\" — სულ 2."
+  },
+  {
+    "id": "oop-01",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "EASY",
+    "codeSnippet": "class Base { int v \u003d 10; }\nclass Sub extends Base {}\nSystem.out.println(new Sub().v);",
+    "options": [
+      "10",
+      "0",
+      "Compile Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sub მემკვიდრეობით იღებს Base-ის ველს v \u003d 10."
+  },
+  {
+    "id": "oop-02",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "EASY",
+    "codeSnippet": "class Animal { String speak() { return \"...\"; } }\nclass Dog extends Animal { @Override String speak() { return \"Woof\"; } }\nSystem.out.println(new Dog().speak());",
+    "options": [
+      "...",
+      "Woof",
+      "null",
+      "Error"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dog-ში გადაფარულია speak() და აბრუნებს \"Woof\"-ს."
+  },
+  {
+    "id": "oop-03",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "EASY",
+    "codeSnippet": "record Point(int x, int y) {}\nvar p \u003d new Point(4, 6);\nSystem.out.println(p.x() + p.y());",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "Error"
+    ],
+    "correctIndex": 2,
+    "explanation": "4 + 6 \u003d 10."
+  },
+  {
+    "id": "oop-04",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "EASY",
+    "codeSnippet": "interface Greeter { default String hi() { return \"Hello\"; } }\nclass Bot implements Greeter {}\nSystem.out.println(new Bot().hi());",
+    "options": [
+      "Hello",
+      "null",
+      "Error",
+      "Bot"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bot იყენებს Greeter-ის default მეთოდს \"Hello\"."
+  },
+  {
+    "id": "oop-05",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "EASY",
+    "codeSnippet": "class Parent { Parent() { System.out.print(\"P\"); } }\nclass Child extends Parent { Child() { System.out.print(\"C\"); } }\nnew Child();",
+    "options": [
+      "PC",
+      "CP",
+      "P",
+      "C"
+    ],
+    "correctIndex": 0,
+    "explanation": "ჯერ მშობლის კონსტრუქტორი სრულდება (P), შემდეგ შვილის (C)."
+  },
+  {
+    "id": "oop-06",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "EASY",
+    "codeSnippet": "abstract class Shape { abstract int area(); }\nclass Square extends Shape { int area() { return 25; } }\nSystem.out.println(new Square().area());",
+    "options": [
+      "25",
+      "5",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "Square ახორციელებს აბსტრაქტულ მეთოდს area() -\u003e 25."
+  },
+  {
+    "id": "oop-07",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "EASY",
+    "codeSnippet": "class A {} class B extends A {}\nSystem.out.println(new B() instanceof A);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "B არის A-ს ქვეკლასი, ამიტომ instanceof A არის true."
+  },
+  {
+    "id": "oop-08",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Parent { String id() { return \"Parent\"; } }\nclass Child extends Parent { @Override String id() { return \"Child\"; } }\nParent ref \u003d new Child();\nSystem.out.println(ref.id());",
+    "options": [
+      "Parent",
+      "Child",
+      "null",
+      "Compile Error"
+    ],
+    "correctIndex": 1,
+    "explanation": "მეთოდებისთვის მოქმედებს დინამიური დისპეტჩერიზაცია -\u003e \"Child\"."
+  },
+  {
+    "id": "oop-09",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Parent { int x \u003d 5; }\nclass Child extends Parent { int x \u003d 9; }\nParent ref \u003d new Child();\nSystem.out.println(ref.x);",
+    "options": [
+      "5",
+      "9",
+      "0",
+      "Compile Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "ველები (fields) არ გადაიფარება (no polymorphism on fields) -\u003e Parent.x \u003d 5."
+  },
+  {
+    "id": "oop-10",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Parent { Parent(int n) { System.out.print(n); } }\nclass Child extends Parent { Child() { super(7); } }\nnew Child();",
+    "options": [
+      "7",
+      "0",
+      "Compile Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "super(7) იძახებს Parent(7) კონსტრუქტორს."
+  },
+  {
+    "id": "oop-11",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "interface I { static String tag() { return \"I\"; } }\nSystem.out.println(I.tag());",
+    "options": [
+      "I",
+      "Compile Error",
+      "null",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "Interface-ის static მეთოდი იძახება ინტერფეისის სახელით."
+  },
+  {
+    "id": "oop-12",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class A { void show(int x) { System.out.print(\"int\"); } }\nclass B extends A { void show(double x) { System.out.print(\"double\"); } }\nnew B().show(5);",
+    "options": [
+      "int",
+      "double",
+      "intdouble",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 არის int და B-მ მემკვიდრეობით მიიღო show(int)."
+  },
+  {
+    "id": "oop-13",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Base { protected int n \u003d 12; }\nclass Derived extends Base { int get() { return n + 3; } }\nSystem.out.println(new Derived().get());",
+    "options": [
+      "12",
+      "15",
+      "3",
+      "Compile Error"
+    ],
+    "correctIndex": 1,
+    "explanation": "protected ველი ხელმისაწვდომია ქვეკლასში -\u003e 12 + 3 \u003d 15."
+  },
+  {
+    "id": "oop-14",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "record Box\u003cT\u003e(T value) {}\nvar b \u003d new Box\u003c\u003e(\"OK\");\nSystem.out.println(b.value());",
+    "options": [
+      "OK",
+      "null",
+      "Error",
+      "Box"
+    ],
+    "correctIndex": 0,
+    "explanation": "b.value() აბრუნებს \"OK\"-ს."
+  },
+  {
+    "id": "oop-15",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "HARD",
+    "codeSnippet": "class A { A() { System.out.print(\"1\"); } { System.out.print(\"2\"); } }\nclass B extends A { B() { System.out.print(\"3\"); } { System.out.print(\"4\"); } }\nnew B();",
+    "options": [
+      "2143",
+      "1234",
+      "2413",
+      "1324"
+    ],
+    "correctIndex": 0,
+    "explanation": "ჯერ A-ს instance block (2) და კონსტრუქტორი (1), შემდეგ B-ს block (4) და კონსტრუქტორი (3)."
+  },
+  {
+    "id": "oop-16",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "HARD",
+    "codeSnippet": "interface A { default String m() { return \"A\"; } }\ninterface B { default String m() { return \"B\"; } }\nclass C implements A, B { public String m() { return A.super.m() + B.super.m(); } }\nSystem.out.println(new C().m());",
+    "options": [
+      "AB",
+      "BA",
+      "A",
+      "B"
+    ],
+    "correctIndex": 0,
+    "explanation": "C აერთიანებს ორივე ინტერფეისის default მეთოდს -\u003e \"AB\"."
+  },
+  {
+    "id": "oop-17",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "HARD",
+    "codeSnippet": "class Base { static void who() { System.out.print(\"B\"); } }\nclass Sub extends Base { static void who() { System.out.print(\"S\"); } }\nBase b \u003d new Sub();\nb.who();",
+    "options": [
+      "B",
+      "S",
+      "BS",
+      "Compile Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "static მეთოდები არ ექვემდებარება overriding-ს (method hiding) -\u003e \"B\"."
+  },
+  {
+    "id": "oop-18",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "HARD",
+    "codeSnippet": "class P { Number get() { return 10; } }\nclass C extends P { @Override Integer get() { return 20; } }\nP p \u003d new C();\nSystem.out.println(p.get());",
+    "options": [
+      "10",
+      "20",
+      "Compile Error",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Covariant return type (Integer extends Number) ვალიდურია -\u003e 20."
+  },
+  {
+    "id": "oop-19",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "HARD",
+    "codeSnippet": "class A { private int x \u003d 1; int read() { return x; } }\nclass B extends A { int x \u003d 2; }\nSystem.out.println(new B().read());",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "Compile Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "A.read() კითხულობს A.x-ს, რომელიც არის 1."
+  },
+  {
+    "id": "oop-20",
+    "category": "OOP / მემკვიდრეობა",
+    "difficulty": "HARD",
+    "codeSnippet": "sealed interface Node permits Leaf {}\nfinal class Leaf implements Node { int v() { return 99; } }\nNode n \u003d new Leaf();\nSystem.out.println(((Leaf) n).v());",
+    "options": [
+      "99",
+      "0",
+      "ClassCastException",
+      "Compile Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "n რეალურად Leaf ობიექტია და v() აბრუნებს 99-ს."
+  },
+  {
+    "id": "exc-01",
+    "category": "try / catch / finally",
+    "difficulty": "EASY",
+    "codeSnippet": "String out \u003d \"start\";\ntry {\n    out \u003d \"ok\";\n} catch (Exception e) {\n    out \u003d \"err\";\n}\nSystem.out.println(out);",
+    "options": [
+      "start",
+      "ok",
+      "err",
+      "null"
+    ],
+    "correctIndex": 1,
+    "explanation": "გამონაკლისი არ მომხდარა, ამიტომ out გახდა \"ok\"."
+  },
+  {
+    "id": "exc-02",
+    "category": "try / catch / finally",
+    "difficulty": "EASY",
+    "codeSnippet": "int r \u003d 0;\ntry {\n    int x \u003d 10 / 0;\n} catch (ArithmeticException e) {\n    r \u003d -1;\n}\nSystem.out.println(r);",
+    "options": [
+      "0",
+      "-1",
+      "10",
+      "Error"
+    ],
+    "correctIndex": 1,
+    "explanation": "0-ზე გაყოფა იწვევს ArithmeticException-ს და r ხდება -1."
+  },
+  {
+    "id": "exc-03",
+    "category": "try / catch / finally",
+    "difficulty": "EASY",
+    "codeSnippet": "StringBuilder sb \u003d new StringBuilder();\ntry {\n    sb.append(\"A\");\n} finally {\n    sb.append(\"B\");\n}\nSystem.out.println(sb);",
+    "options": [
+      "A",
+      "B",
+      "AB",
+      "BA"
+    ],
+    "correctIndex": 2,
+    "explanation": "finally ბლოკი ყოველთვის სრულდება -\u003e \"AB\"."
+  },
+  {
+    "id": "exc-04",
+    "category": "try / catch / finally",
+    "difficulty": "EASY",
+    "codeSnippet": "String msg \u003d \"init\";\ntry {\n    throw new IllegalArgumentException();\n} catch (IllegalArgumentException e) {\n    msg \u003d \"caught\";\n}\nSystem.out.println(msg);",
+    "options": [
+      "init",
+      "caught",
+      "Exception",
+      "null"
+    ],
+    "correctIndex": 1,
+    "explanation": "IllegalArgumentException იჭერება catch ბლოკში."
+  },
+  {
+    "id": "exc-05",
+    "category": "try / catch / finally",
+    "difficulty": "EASY",
+    "codeSnippet": "int x \u003d 1;\ntry {\n    x \u003d 2;\n} finally {\n    x +\u003d 3;\n}\nSystem.out.println(x);",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "try-ში x\u003d2, finally-ში 2+3\u003d5."
+  },
+  {
+    "id": "exc-06",
+    "category": "try / catch / finally",
+    "difficulty": "EASY",
+    "codeSnippet": "boolean hit \u003d false;\ntry {\n    Integer.parseInt(\"abc\");\n} catch (NumberFormatException e) {\n    hit \u003d true;\n}\nSystem.out.println(hit);",
+    "options": [
+      "false",
+      "true",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"abc\" არ არის რიცხვი, ამიტომ NumberFormatException დაიჭირება."
+  },
+  {
+    "id": "exc-07",
+    "category": "try / catch / finally",
+    "difficulty": "EASY",
+    "codeSnippet": "String s \u003d \"\";\ntry {\n    s +\u003d \"1\";\n} finally {\n    s +\u003d \"2\";\n}\nSystem.out.println(s);",
+    "options": [
+      "1",
+      "2",
+      "12",
+      "21"
+    ],
+    "correctIndex": 2,
+    "explanation": "სრულდება 1 შემდეგ 2 -\u003e \"12\"."
+  },
+  {
+    "id": "exc-08",
+    "category": "try / catch / finally",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "StringBuilder sb \u003d new StringBuilder();\ntry {\n    sb.append(\"T\");\n    throw new RuntimeException();\n} catch (RuntimeException e) {\n    sb.append(\"C\");\n} finally {\n    sb.append(\"F\");\n}\nSystem.out.println(sb);",
+    "options": [
+      "TCF",
+      "TF",
+      "CF",
+      "TFC"
+    ],
+    "correctIndex": 0,
+    "explanation": "თანმიმდევრობაა try (T) -\u003e catch (C) -\u003e finally (F)."
+  },
+  {
+    "id": "exc-09",
+    "category": "try / catch / finally",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "String res \u003d \"\";\ntry {\n    String s \u003d null;\n    s.length();\n} catch (NullPointerException e) {\n    res \u003d \"NPE\";\n} catch (Exception e) {\n    res \u003d \"EX\";\n}\nSystem.out.println(res);",
+    "options": [
+      "NPE",
+      "EX",
+      "null",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "პირველი შესაბამისი catch ბლოკია NullPointerException."
+  },
+  {
+    "id": "exc-10",
+    "category": "try / catch / finally",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "StringBuilder sb \u003d new StringBuilder();\ntry {\n    sb.append(\"A\");\n    return;\n} finally {\n    sb.append(\"B\");\n}\n// თუ მეთოდი აბრუნებს sb.toString()-ს, რა იქნება?",
+    "options": [
+      "AB",
+      "A",
+      "B",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "return-მდეც კი finally ბლოკი სრულდება და ამატებს \"B\"-ს."
+  },
+  {
+    "id": "exc-11",
+    "category": "try / catch / finally",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "int v \u003d 0;\ntry {\n    int[] a \u003d {1, 2};\n    v \u003d a[5];\n} catch (IndexOutOfBoundsException e) {\n    v \u003d 77;\n} finally {\n    v +\u003d 1;\n}\nSystem.out.println(v);",
+    "options": [
+      "0",
+      "77",
+      "78",
+      "Error"
+    ],
+    "correctIndex": 2,
+    "explanation": "catch-ში v\u003d77, finally-ში 77+1\u003d78."
+  },
+  {
+    "id": "exc-12",
+    "category": "try / catch / finally",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "String out \u003d \"\";\ntry {\n    throw new IllegalStateException();\n} catch (IllegalArgumentException | IllegalStateException e) {\n    out \u003d \"MULTI\";\n}\nSystem.out.println(out);",
+    "options": [
+      "MULTI",
+      "",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "multi-catch ბლოკი იჭერს IllegalStateException-ს."
+  },
+  {
+    "id": "exc-13",
+    "category": "try / catch / finally",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "StringBuilder sb \u003d new StringBuilder();\ntry {\n    sb.append(\"1\");\n} catch (Exception e) {\n    sb.append(\"2\");\n} finally {\n    sb.append(\"3\");\n}\nSystem.out.println(sb);",
+    "options": [
+      "13",
+      "123",
+      "1",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "გამონაკლისი არ მომხდარა, catch გამოტოვებულია -\u003e \"13\"."
+  },
+  {
+    "id": "exc-14",
+    "category": "try / catch / finally",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "String tag \u003d \"none\";\ntry {\n    try {\n        throw new RuntimeException();\n    } finally {\n        tag \u003d \"inner-finally\";\n    }\n} catch (RuntimeException e) {\n    // outer catch\n}\nSystem.out.println(tag);",
+    "options": [
+      "inner-finally",
+      "none",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "შიდა finally სრულდება გარე catch-ში გადასვლამდე."
+  },
+  {
+    "id": "exc-15",
+    "category": "try / catch / finally",
+    "difficulty": "HARD",
+    "codeSnippet": "static int test() {\n    try {\n        return 10;\n    } finally {\n        return 20;\n    }\n}\nSystem.out.println(test());",
+    "options": [
+      "20",
+      "10",
+      "0",
+      "Compile Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "finally ბლოკში არსებული return გადაფარავს try-ის return-ს -\u003e 20."
+  },
+  {
+    "id": "exc-16",
+    "category": "try / catch / finally",
+    "difficulty": "HARD",
+    "codeSnippet": "static int test() {\n    int x \u003d 10;\n    try {\n        return x;\n    } finally {\n        x \u003d 99;\n    }\n}\nSystem.out.println(test());",
+    "options": [
+      "10",
+      "99",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "return 10-ის მნიშვნელობა უკვე დაფიქსირდა სანამ finally x-ს შეცვლიდა."
+  },
+  {
+    "id": "exc-17",
+    "category": "try / catch / finally",
+    "difficulty": "HARD",
+    "codeSnippet": "StringBuilder sb \u003d new StringBuilder();\ntry {\n    throw new RuntimeException(\"E1\");\n} catch (RuntimeException e) {\n    sb.append(\"C\");\n    throw new RuntimeException(\"E2\");\n} finally {\n    sb.append(\"F\");\n}\n// რა იქნება sb finally-ის ბოლოს?",
+    "options": [
+      "CF",
+      "C",
+      "F",
+      "TCF"
+    ],
+    "correctIndex": 0,
+    "explanation": "catch ამატებს C-ს, ისვრის ახალ გამონაკლისს და finally ამატებს F-ს."
+  },
+  {
+    "id": "exc-18",
+    "category": "try / catch / finally",
+    "difficulty": "HARD",
+    "codeSnippet": "try (var r \u003d new java.io.StringReader(\"hi\")) {\n    System.out.println(r.read() \u003e 0);\n}",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "try-with-resources კითხულობს \u0027h\u0027-ის ASCII კოდს (\u003e 0) და ავტომატურად ხურავს რესურსს."
+  },
+  {
+    "id": "exc-19",
+    "category": "try / catch / finally",
+    "difficulty": "HARD",
+    "codeSnippet": "String s \u003d \"ok\";\ntry {\n    if (true) throw new Exception();\n    s \u003d \"after\";\n} catch (Exception e) {\n    s \u003d \"caught\";\n} finally {\n    s +\u003d \"!\";\n}\nSystem.out.println(s);",
+    "options": [
+      "caught!",
+      "after!",
+      "ok!",
+      "caught"
+    ],
+    "correctIndex": 0,
+    "explanation": "throw-ის შემდეგ s\u003d\"after\" არ შესრულებულა, catch -\u003e \"caught\", finally -\u003e \"caught!\"."
+  },
+  {
+    "id": "exc-20",
+    "category": "try / catch / finally",
+    "difficulty": "HARD",
+    "codeSnippet": "int count \u003d 0;\nfor (int i \u003d 0; i \u003c 3; i++) {\n    try {\n        if (i \u003d\u003d 1) continue;\n        count++;\n    } finally {\n        count +\u003d 10;\n    }\n}\nSystem.out.println(count);",
+    "options": [
+      "32",
+      "22",
+      "12",
+      "30"
+    ],
+    "correctIndex": 0,
+    "explanation": "3 იტერაციაზე finally 3-ჯერ სრულდება (+30) და count++ 2-ჯერ (+2) -\u003e 32."
+  },
+  {
+    "id": "stg-01",
+    "category": "Strings",
+    "difficulty": "EASY",
+    "codeSnippet": "String s \u003d \"Java\";\nSystem.out.println(s.length());",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Java\" შედგება 4 სიმბოლოსგან."
+  },
+  {
+    "id": "stg-02",
+    "category": "Strings",
+    "difficulty": "EASY",
+    "codeSnippet": "String s \u003d \"Hello\";\nSystem.out.println(s.charAt(1));",
+    "options": [
+      "e",
+      "H",
+      "l",
+      "o"
+    ],
+    "correctIndex": 0,
+    "explanation": "ინდექსზე 1 დგას \u0027e\u0027."
+  },
+  {
+    "id": "stg-03",
+    "category": "Strings",
+    "difficulty": "EASY",
+    "codeSnippet": "String s \u003d \"code quiz\";\nSystem.out.println(s.toUpperCase());",
+    "options": [
+      "CODE QUIZ",
+      "Code Quiz",
+      "code quiz",
+      "error"
+    ],
+    "correctIndex": 0,
+    "explanation": "toUpperCase() გადააქვს დიდ ასოებში."
+  },
+  {
+    "id": "stg-04",
+    "category": "Strings",
+    "difficulty": "EASY",
+    "codeSnippet": "System.out.println(\"arena\".startsWith(\"ar\"));",
+    "options": [
+      "true",
+      "false",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"arena\" იწყება \"ar\"-ით -\u003e true."
+  },
+  {
+    "id": "stg-05",
+    "category": "Strings",
+    "difficulty": "EASY",
+    "codeSnippet": "System.out.println(\"test.java\".endsWith(\".java\"));",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "სტრიქონი მთავრდება \".java\"-თი -\u003e true."
+  },
+  {
+    "id": "stg-06",
+    "category": "Strings",
+    "difficulty": "EASY",
+    "codeSnippet": "System.out.println(\"  hi  \".trim().length());",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "trim() შლის კიდის ცარიელ ადგილებს და რჩება \"hi\" (სიგრძე 2)."
+  },
+  {
+    "id": "stg-07",
+    "category": "Strings",
+    "difficulty": "EASY",
+    "codeSnippet": "System.out.println(\"ha\".repeat(3));",
+    "options": [
+      "hahaha",
+      "ha3",
+      "ha ha ha",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "repeat(3) იმეორებს \"ha\"-ს 3-ჯერ -\u003e \"hahaha\"."
+  },
+  {
+    "id": "stg-08",
+    "category": "Strings",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "String a \u003d \"Java\";\nString b \u003d new String(\"Java\");\nSystem.out.println((a \u003d\u003d b) + \" \" + a.equals(b));",
+    "options": [
+      "false true",
+      "true true",
+      "false false",
+      "true false"
+    ],
+    "correctIndex": 0,
+    "explanation": "\u003d\u003d ადარებს მითითებას (false), equals — მნიშვნელობას (true)."
+  },
+  {
+    "id": "stg-09",
+    "category": "Strings",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "System.out.println(\"Programming\".substring(3, 7));",
+    "options": [
+      "gram",
+      "rog",
+      "prog",
+      "ramm"
+    ],
+    "correctIndex": 0,
+    "explanation": "substring(3, 7) იღებს ინდექსებს 3, 4, 5, 6 -\u003e \"gram\"."
+  },
+  {
+    "id": "stg-10",
+    "category": "Strings",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "System.out.println(\"a-b-c\".split(\"-\").length);",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "გაყოფისას მიიღება [\"a\", \"b\", \"c\"] -\u003e სიგრძე 3."
+  },
+  {
+    "id": "stg-11",
+    "category": "Strings",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "System.out.println(\"banana\".indexOf(\u0027a\u0027));",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "\u0027a\u0027-ს პირველი შემხვედრი ინდექსი არის 1."
+  },
+  {
+    "id": "stg-12",
+    "category": "Strings",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "System.out.println(\"banana\".lastIndexOf(\u0027a\u0027));",
+    "options": [
+      "5",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "\u0027a\u0027-ს ბოლო ინდექსი არის 5."
+  },
+  {
+    "id": "stg-13",
+    "category": "Strings",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "System.out.println(\"1_2_3\".replace(\u0027_\u0027, \u0027.\u0027));",
+    "options": [
+      "1.2.3",
+      "1_2_3",
+      "123",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "replace(\u0027_\u0027, \u0027.\u0027) ცვლის ყველა \u0027_\u0027 სიმბოლოს \u0027.\u0027-ით."
+  },
+  {
+    "id": "stg-14",
+    "category": "Strings",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "System.out.println(String.join(\"-\", \"A\", \"B\", \"C\"));",
+    "options": [
+      "A-B-C",
+      "ABC",
+      "A B C",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "String.join აერთიანებს გამყოფით \"-\"."
+  },
+  {
+    "id": "stg-15",
+    "category": "Strings",
+    "difficulty": "HARD",
+    "codeSnippet": "String s1 \u003d \"Hello\";\nString s2 \u003d \"Hel\" + \"lo\";\nSystem.out.println(s1 \u003d\u003d s2);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "კონსტანტების კონკატენაცია compile-time-ში ხდება და ორივე String Pool-ის ერთ ობიექტზე მიუთითებს."
+  },
+  {
+    "id": "stg-16",
+    "category": "Strings",
+    "difficulty": "HARD",
+    "codeSnippet": "String prefix \u003d \"Hel\";\nString s1 \u003d \"Hello\";\nString s2 \u003d prefix + \"lo\";\nSystem.out.println(s1 \u003d\u003d s2);",
+    "options": [
+      "false",
+      "true",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "ცვლადით კონკატენაცია ქმნის ახალ String ობიექტს heap-ში -\u003e false."
+  },
+  {
+    "id": "stg-17",
+    "category": "Strings",
+    "difficulty": "HARD",
+    "codeSnippet": "String prefix \u003d \"Hel\";\nString s1 \u003d \"Hello\";\nString s2 \u003d (prefix + \"lo\").intern();\nSystem.out.println(s1 \u003d\u003d s2);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "intern() აბრუნებს String Pool-ში არსებულ მითითებას -\u003e true."
+  },
+  {
+    "id": "stg-18",
+    "category": "Strings",
+    "difficulty": "HARD",
+    "codeSnippet": "String s \u003d \"\";\nSystem.out.println(s.isEmpty() + \" \" + \"   \".isBlank());",
+    "options": [
+      "true true",
+      "false true",
+      "true false",
+      "false false"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"\" არის empty (true), ხოლო \"   \" არის blank (true)."
+  },
+  {
+    "id": "stg-19",
+    "category": "Strings",
+    "difficulty": "HARD",
+    "codeSnippet": "var sb \u003d new StringBuilder(\"abc\");\nsb.reverse().deleteCharAt(0);\nSystem.out.println(sb);",
+    "options": [
+      "ba",
+      "cb",
+      "abc",
+      "ab"
+    ],
+    "correctIndex": 0,
+    "explanation": "reverse() -\u003e \"cba\", deleteCharAt(0) შლის \u0027c\u0027-ს -\u003e \"ba\"."
+  },
+  {
+    "id": "stg-20",
+    "category": "Strings",
+    "difficulty": "HARD",
+    "codeSnippet": "System.out.println(\"\\u0041\" + 1);",
+    "options": [
+      "A1",
+      "66",
+      "B",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "\\u0041 არის \u0027A\u0027, ხოლო \u0027A\u0027 + 1 სტრიქონთან კონკატენაციით იძლევა \"A1\"-ს."
+  },
+  {
+    "id": "col-01",
+    "category": "Collections",
+    "difficulty": "EASY",
+    "codeSnippet": "var list \u003d new java.util.ArrayList\u003cString\u003e();\nlist.add(\"Java\");\nlist.add(\"FX\");\nSystem.out.println(list.size());",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "სიაში 2 ელემენტია."
+  },
+  {
+    "id": "col-02",
+    "category": "Collections",
+    "difficulty": "EASY",
+    "codeSnippet": "var list \u003d List.of(\"x\", \"y\", \"z\");\nSystem.out.println(list.get(1));",
+    "options": [
+      "y",
+      "x",
+      "z",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "ინდექსზე 1 მდებარე ელემენტია \"y\"."
+  },
+  {
+    "id": "col-03",
+    "category": "Collections",
+    "difficulty": "EASY",
+    "codeSnippet": "var set \u003d new java.util.HashSet\u003c\u003e(List.of(1, 2, 2, 3));\nSystem.out.println(set.size());",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "HashSet-ში დუბლიკატი 2 არ ინახება -\u003e ზომა 3."
+  },
+  {
+    "id": "col-04",
+    "category": "Collections",
+    "difficulty": "EASY",
+    "codeSnippet": "var map \u003d new java.util.HashMap\u003cString, Integer\u003e();\nmap.put(\"A\", 10);\nSystem.out.println(map.get(\"A\"));",
+    "options": [
+      "10",
+      "null",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"A\" გასაღების მნიშვნელობაა 10."
+  },
+  {
+    "id": "col-05",
+    "category": "Collections",
+    "difficulty": "EASY",
+    "codeSnippet": "var list \u003d new java.util.ArrayList\u003c\u003e(List.of(5, 6, 7));\nlist.remove(0);\nSystem.out.println(list.get(0));",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "0-ინდექსის (5) წაშლის შემდეგ პირველი ხდება 6."
+  },
+  {
+    "id": "col-06",
+    "category": "Collections",
+    "difficulty": "EASY",
+    "codeSnippet": "System.out.println(List.of(10, 20, 30).contains(20));",
+    "options": [
+      "true",
+      "false",
+      "1",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "სია შეიცავს 20-ს -\u003e true."
+  },
+  {
+    "id": "col-07",
+    "category": "Collections",
+    "difficulty": "EASY",
+    "codeSnippet": "var stack \u003d new java.util.ArrayDeque\u003cInteger\u003e();\nstack.push(1);\nstack.push(2);\nSystem.out.println(stack.pop());",
+    "options": [
+      "2",
+      "1",
+      "null",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "LIFO პრინციპით ბოლოს ჩასმული 2 ამოდის პირველი."
+  },
+  {
+    "id": "col-08",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var map \u003d new java.util.HashMap\u003cString, Integer\u003e();\nmap.put(\"k\", 1);\nmap.put(\"k\", 2);\nSystem.out.println(map.size() + \" \" + map.get(\"k\"));",
+    "options": [
+      "1 2",
+      "2 2",
+      "1 1",
+      "2 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "იგივე გასაღებზე put აახლებს მნიშვნელობას 2-ზე, ზომა რჩება 1."
+  },
+  {
+    "id": "col-09",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var map \u003d new java.util.HashMap\u003cString, Integer\u003e();\nSystem.out.println(map.getOrDefault(\"missing\", 42));",
+    "options": [
+      "42",
+      "null",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "გასაღები არ არსებობს, ამიტომ ბრუნდება default მნიშვნელობა 42."
+  },
+  {
+    "id": "col-10",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var list \u003d new java.util.ArrayList\u003c\u003e(List.of(3, 1, 2));\njava.util.Collections.sort(list);\nSystem.out.println(list);",
+    "options": [
+      "[1, 2, 3]",
+      "[3, 2, 1]",
+      "[3, 1, 2]",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "Collections.sort ალაგებს ზრდადობით -\u003e [1, 2, 3]."
+  },
+  {
+    "id": "col-11",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var set \u003d new java.util.TreeSet\u003c\u003e(List.of(9, 2, 5));\nSystem.out.println(set.first());",
+    "options": [
+      "2",
+      "9",
+      "5",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "TreeSet ინახავს ელემენტებს დალაგებულად; first() არის 2."
+  },
+  {
+    "id": "col-12",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var q \u003d new java.util.ArrayDeque\u003cString\u003e();\nq.offer(\"first\");\nq.offer(\"second\");\nSystem.out.println(q.poll());",
+    "options": [
+      "first",
+      "second",
+      "null",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "FIFO რიგში poll() აბრუნებს პირველ ელემენტს \"first\"."
+  },
+  {
+    "id": "col-13",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var list \u003d new java.util.ArrayList\u003c\u003e(List.of(\"a\", \"b\", \"c\"));\nlist.clear();\nSystem.out.println(list.isEmpty());",
+    "options": [
+      "true",
+      "false",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "clear()-ის შემდეგ სია ცარიელია -\u003e true."
+  },
+  {
+    "id": "col-14",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "var map \u003d new java.util.HashMap\u003cString, Integer\u003e();\nmap.putIfAbsent(\"x\", 7);\nmap.putIfAbsent(\"x\", 8);\nSystem.out.println(map.get(\"x\"));",
+    "options": [
+      "7",
+      "8",
+      "null",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "putIfAbsent არ ცვლის უკვე არსებულ მნიშვნელობას (7)."
+  },
+  {
+    "id": "col-15",
+    "category": "Collections",
+    "difficulty": "HARD",
+    "codeSnippet": "var list \u003d List.of(1, 2, 3);\nboolean threw \u003d false;\ntry {\n    list.add(4);\n} catch (UnsupportedOperationException e) {\n    threw \u003d true;\n}\nSystem.out.println(threw);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "List.of(...) ქმნის unmodifiable სიას და add() ისვრის UnsupportedOperationException-ს."
+  },
+  {
+    "id": "col-16",
+    "category": "Collections",
+    "difficulty": "HARD",
+    "codeSnippet": "var list \u003d new java.util.ArrayList\u003c\u003e(List.of(\"a\", \"b\"));\nboolean caught \u003d false;\ntry {\n    for (String s : list) {\n        list.add(\"c\");\n    }\n} catch (java.util.ConcurrentModificationException e) {\n    caught \u003d true;\n}\nSystem.out.println(caught);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "for-each იტერაციისას სიის სტრუქტურული ცვლილება იწვევს ConcurrentModificationException-ს."
+  },
+  {
+    "id": "col-17",
+    "category": "Collections",
+    "difficulty": "HARD",
+    "codeSnippet": "var s1 \u003d java.util.Set.of(\"A\", \"B\");\nvar s2 \u003d java.util.Set.of(\"B\", \"A\");\nSystem.out.println(s1.equals(s2));",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "Set.equals ადარებს ელემენტთა სიმრავლეს რიგის მიუხედავად -\u003e true."
+  },
+  {
+    "id": "col-18",
+    "category": "Collections",
+    "difficulty": "HARD",
+    "codeSnippet": "var l1 \u003d List.of(1, 2);\nvar l2 \u003d List.of(2, 1);\nSystem.out.println(l1.equals(l2));",
+    "options": [
+      "false",
+      "true",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "List.equals ითვალისწინებს ელემენტების რიგს -\u003e false."
+  },
+  {
+    "id": "col-19",
+    "category": "Collections",
+    "difficulty": "HARD",
+    "codeSnippet": "var map \u003d new java.util.HashMap\u003cString, Integer\u003e();\nmap.merge(\"hits\", 1, Integer::sum);\nmap.merge(\"hits\", 1, Integer::sum);\nSystem.out.println(map.get(\"hits\"));",
+    "options": [
+      "2",
+      "1",
+      "null",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "merge ორჯერ ჯამავს 1+1 -\u003e 2."
+  },
+  {
+    "id": "col-20",
+    "category": "Collections",
+    "difficulty": "HARD",
+    "codeSnippet": "var list \u003d new java.util.ArrayList\u003c\u003e(List.of(10, 20, 30, 40));\nlist.removeIf(n -\u003e n \u003c 25);\nSystem.out.println(list);",
+    "options": [
+      "[30, 40]",
+      "[10, 20]",
+      "[20, 30, 40]",
+      "[]"
+    ],
+    "correctIndex": 0,
+    "explanation": "იშლება 10 და 20; რჩება [30, 40]."
+  },
+  {
+    "id": "cor-01",
+    "category": "Core Java",
+    "difficulty": "EASY",
+    "codeSnippet": "int x \u003d 5;\nx +\u003d 3;\nSystem.out.println(x);",
+    "options": [
+      "8",
+      "53",
+      "3",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 + 3 \u003d 8."
+  },
+  {
+    "id": "cor-02",
+    "category": "Core Java",
+    "difficulty": "EASY",
+    "codeSnippet": "System.out.println(7 / 2);",
+    "options": [
+      "3",
+      "3.5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "ორი int-ის გაყოფა int შედეგს იძლევა -\u003e 3."
+  },
+  {
+    "id": "cor-03",
+    "category": "Core Java",
+    "difficulty": "EASY",
+    "codeSnippet": "System.out.println(7 % 2);",
+    "options": [
+      "1",
+      "0",
+      "3",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "7-ის გაყოფისას 2-ზე ნაშთია 1."
+  },
+  {
+    "id": "cor-04",
+    "category": "Core Java",
+    "difficulty": "EASY",
+    "codeSnippet": "boolean a \u003d true, b \u003d false;\nSystem.out.println(a \u0026\u0026 b);",
+    "options": [
+      "false",
+      "true",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "true \u0026\u0026 false არის false."
+  },
+  {
+    "id": "cor-05",
+    "category": "Core Java",
+    "difficulty": "EASY",
+    "codeSnippet": "boolean a \u003d true, b \u003d false;\nSystem.out.println(a || b);",
+    "options": [
+      "true",
+      "false",
+      "1",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "true || false არის true."
+  },
+  {
+    "id": "cor-06",
+    "category": "Core Java",
+    "difficulty": "EASY",
+    "codeSnippet": "int[] arr \u003d {10, 20, 30};\nSystem.out.println(arr.length);",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "მასივის სიგრძეა 3."
+  },
+  {
+    "id": "cor-07",
+    "category": "Core Java",
+    "difficulty": "EASY",
+    "codeSnippet": "int x \u003d 2;\nString label \u003d switch (x) {\n    case 1 -\u003e \"One\";\n    case 2 -\u003e \"Two\";\n    default -\u003e \"Other\";\n};\nSystem.out.println(label);",
+    "options": [
+      "Two",
+      "One",
+      "Other",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "switch expression აბრუნებს \"Two\"-ს."
+  },
+  {
+    "id": "cor-08",
+    "category": "Core Java",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "int a \u003d 5;\nint b \u003d a++;\nSystem.out.println(b + \" \" + a);",
+    "options": [
+      "5 6",
+      "6 6",
+      "5 5",
+      "6 5"
+    ],
+    "correctIndex": 0,
+    "explanation": "postfix ++ ჯერ აბრუნებს ძველ მნიშვნელობას (5) და მერე ზრდის a-ს (6)."
+  },
+  {
+    "id": "cor-09",
+    "category": "Core Java",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "int a \u003d 5;\nint b \u003d ++a;\nSystem.out.println(b + \" \" + a);",
+    "options": [
+      "6 6",
+      "5 6",
+      "6 5",
+      "5 5"
+    ],
+    "correctIndex": 0,
+    "explanation": "prefix ++ ჯერ ზრდის a-ს (6) და მერე აბრუნებს 6-ს."
+  },
+  {
+    "id": "cor-10",
+    "category": "Core Java",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "int sum \u003d 0;\nfor (int i \u003d 1; i \u003c\u003d 5; i++) {\n    if (i \u003d\u003d 3) continue;\n    sum +\u003d i;\n}\nSystem.out.println(sum);",
+    "options": [
+      "12",
+      "15",
+      "10",
+      "9"
+    ],
+    "correctIndex": 0,
+    "explanation": "1 + 2 + 4 + 5 \u003d 12 (3 გამოტოვებულია)."
+  },
+  {
+    "id": "cor-11",
+    "category": "Core Java",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "int last \u003d 0;\nfor (int i \u003d 0; i \u003c 10; i++) {\n    if (i \u003d\u003d 4) break;\n    last \u003d i;\n}\nSystem.out.println(last);",
+    "options": [
+      "3",
+      "4",
+      "9",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "i \u003d\u003d 4-ზე ციკლი წყდება; ბოლო შესრულებული იყო i \u003d 3."
+  },
+  {
+    "id": "cor-12",
+    "category": "Core Java",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "Integer x \u003d 100;\nInteger y \u003d 100;\nSystem.out.println(x \u003d\u003d y);",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "Integer cache (-128..127) საზღვარში 100-ზე \u003d\u003d არის true."
+  },
+  {
+    "id": "cor-13",
+    "category": "Core Java",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "Integer x \u003d 200;\nInteger y \u003d 200;\nSystem.out.println(x.equals(y));",
+    "options": [
+      "true",
+      "false",
+      "Error",
+      "null"
+    ],
+    "correctIndex": 0,
+    "explanation": "equals() ყოველთვის ადარებს მნიშვნელობებს -\u003e true."
+  },
+  {
+    "id": "cor-14",
+    "category": "Core Java",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "int n \u003d -5;\nString sign \u003d n \u003e 0 ? \"+\" : (n \u003c 0 ? \"-\" : \"0\");\nSystem.out.println(sign);",
+    "options": [
+      "-",
+      "+",
+      "0",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "-5 \u003c 0, ამიტომ ბრუნდება \"-\"."
+  },
+  {
+    "id": "cor-15",
+    "category": "Core Java",
+    "difficulty": "HARD",
+    "codeSnippet": "byte b \u003d (byte) 130;\nSystem.out.println(b);",
+    "options": [
+      "-126",
+      "130",
+      "126",
+      "-128"
+    ],
+    "correctIndex": 0,
+    "explanation": "signed byte დიაპაზონია -128..127; 130 wrap-დება -126-ზე."
+  },
+  {
+    "id": "cor-16",
+    "category": "Core Java",
+    "difficulty": "HARD",
+    "codeSnippet": "System.out.println(1 + 2 + \"3\" + 4 + 5);",
+    "options": [
+      "3345",
+      "339",
+      "12345",
+      "645"
+    ],
+    "correctIndex": 0,
+    "explanation": "ჯერ 1+2\u003d3, შემდეგ \"3\"-თან კონკატენაცია -\u003e \"33\", შემდეგ \"4\" და \"5\" -\u003e \"3345\"."
+  },
+  {
+    "id": "cor-17",
+    "category": "Core Java",
+    "difficulty": "HARD",
+    "codeSnippet": "int x \u003d 16;\nSystem.out.println(x \u003e\u003e 2);",
+    "options": [
+      "4",
+      "64",
+      "8",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "16 \u003e\u003e 2 იგივეა რაც 16 / 4 -\u003e 4."
+  },
+  {
+    "id": "cor-18",
+    "category": "Core Java",
+    "difficulty": "HARD",
+    "codeSnippet": "int x \u003d 1;\nSystem.out.println(x \u003c\u003c 3);",
+    "options": [
+      "8",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "1 \u003c\u003c 3 იგივეა რაც 1 * 8 -\u003e 8."
+  },
+  {
+    "id": "cor-19",
+    "category": "Core Java",
+    "difficulty": "HARD",
+    "codeSnippet": "int count \u003d 0;\nif (false \u0026\u0026 (++count \u003e 0)) {}\nSystem.out.println(count);",
+    "options": [
+      "0",
+      "1",
+      "true",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "short-circuit \u0026\u0026-ის გამო ++count არ შესრულებულა -\u003e 0."
+  },
+  {
+    "id": "cor-20",
+    "category": "Core Java",
+    "difficulty": "HARD",
+    "codeSnippet": "int count \u003d 0;\nif (true || (++count \u003e 0)) {}\nSystem.out.println(count);",
+    "options": [
+      "0",
+      "1",
+      "true",
+      "Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "short-circuit ||-ის გამო ++count არ შესრულებულა -\u003e 0."
+  },
+  {
+    "id": "ai-4a56e819",
+    "category": "String Pool",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "String s1 \u003d \"Java\";\nString s2 \u003d new String(\"Java\");\nString s3 \u003d s2.intern();\nSystem.out.println(s1 \u003d\u003d s3);",
+    "options": [
+      "true",
+      "false",
+      "NullPointerException",
+      "컴파일 ერორი"
+    ],
+    "correctIndex": 0,
+    "explanation": "მეთოდი intern() აბრუნებს მითითებას სტრიქონზე სტრიქონთა აუზიდან (String Pool). რადგან s1 და s3 მიუთითებენ აუზში არსებულ ზუსტად იმავე ობიექტზე, ტოლობის შემოწმება აბრუნებს true-ს."
+  },
+  {
+    "id": "ai-c0819bdf",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cString\u003e list \u003d new ArrayList\u003c\u003e(List.of(\"a\", \"b\", \"c\"));\nlist.removeIf(s -\u003e s.equals(\"b\"));\nSystem.out.println(list.size());",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "UnsupportedOperationException"
+    ],
+    "correctIndex": 0,
+    "explanation": "რადგან სია შექმნილია როგორც ახალი ArrayList, ის მუტაბელურია. removeIf მეთოდი წარმატებით შლის ელემენტს \"b\", რის შედეგადაც სიის ზომა ხდება 2."
+  },
+  {
+    "id": "ai-c1710b84",
+    "category": "Streams",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cInteger\u003e numbers \u003d List.of(1, 2, 3, 4);\nint sum \u003d numbers.stream()\n    .filter(n -\u003e n % 2 \u003d\u003d 0)\n    .mapToInt(n -\u003e n)\n    .sum();\nSystem.out.println(sum);",
+    "options": [
+      "6",
+      "10",
+      "4",
+      "IllegalArgumentException"
+    ],
+    "correctIndex": 0,
+    "explanation": "ფილტრი ტოვებს მხოლოდ ლუწ რიცხვებს (2 და 4). მათი ჯამი არის 2 + 4 \u003d 6. IntStream.sum() აბრუნებს 6-ს."
+  },
+  {
+    "id": "ai-f2dc115c",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "class Parent {\n    static void display() { System.out.print(\"Parent\"); }\n}\nclass Child extends Parent {\n    static void display() { System.out.print(\"Child\"); }\n}\npublic class Test {\n    public static void main(String[] args) {\n        Parent p \u003d new Child();\n        p.display();\n    }\n}",
+    "options": [
+      "Parent",
+      "Child",
+      "컴파일 ერორი",
+      "Runtime Exception"
+    ],
+    "correctIndex": 0,
+    "explanation": "სტატიკური მეთოდები არ ექვემდებარება გადაფარვას (method overriding), არამედ ისინი ინფუთდებიან ცვლადის ტიპის მიხედვით. რადგან p ცვლადის ტიპია Parent, გამოიძახება Parent-ის სტატიკური მეთოდი."
+  },
+  {
+    "id": "ai-658391c5",
+    "category": "Exceptions",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "public class Main {\n    public static void main(String[] args) {\n        try {\n            int x \u003d 10 / 0;\n        } catch (ArithmeticException e) {\n            System.out.print(\"Catch \");\n            return;\n        } finally {\n            System.out.print(\"Finally\");\n        }\n    }\n}",
+    "options": [
+      "Catch Finally",
+      "Finally",
+      "Catch",
+      "ArithmeticException"
+    ],
+    "correctIndex": 0,
+    "explanation": "catch ბლოკი იჭერს არითმეტიკულ შეცდომას და ბეჭდავს \"Catch \". მიუხედავად იმისა, რომ catch-ში არის return, finally ბლოკი მაინც შესრულდება და დაბეჭდავს \"Finally\"-ს."
+  },
+  {
+    "id": "ai-8abe939f",
+    "category": "Collections",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "List\u003cString\u003e list \u003d new ArrayList\u003c\u003e(List.of(\"A\", \"B\", \"C\"));\nlist.removeIf(s -\u003e s.equals(\"B\"));\nSystem.out.println(list.size());",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "UnsupportedOperationException"
+    ],
+    "correctIndex": 0,
+    "explanation": "removeIf მეთოდი წარმატებით შლის იმ ელემენტებს, რომლებიც აკმაყოფილებენ პრედიკატს. სია იქმნება List.of-ით, მაგრამ შემდეგ გადაეცემა ახალი ArrayList-ის კონსტრუქტორს, ამიტომ ის მუტაბელურია."
+  },
+  {
+    "id": "ai-4158d519",
+    "category": "Streams",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "long count \u003d Stream.of(\"apple\", \"banana\", \"cherry\", \"apricot\")\n    .filter(s -\u003e s.startsWith(\"a\"))\n    .count();\nSystem.out.println(count);",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "ფილტრი არჩევს მხოლოდ იმ სიტყვებს, რომლებიც იწყება ასო \u0027ა\u0027-თი. ესენია \u0027apple\u0027 და \u0027apricot\u0027, ანუ სულ ორი ელემენტი."
+  },
+  {
+    "id": "ai-c4c0462b",
+    "category": "Exceptions",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "try {\n    int x \u003d 10 / 0;\n} catch (ArithmeticException e) {\n    System.out.print(\"Catch \");\n} finally {\n    System.out.print(\"Finally\");\n}",
+    "options": [
+      "Catch Finally",
+      "Finally",
+      "ArithmeticException",
+      "Compilation Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "ნულზე გაყოფა იწვევს ArithmeticException-ს, რომელიც იჭერება catch ბლოკში. მიუხედავად ამისა, finally ბლოკი მაინც შესრულდება."
+  },
+  {
+    "id": "ai-5fefb461",
+    "category": "OOP",
+    "difficulty": "MEDIUM",
+    "codeSnippet": "interface Animal {\n    default void sound() {\n        System.out.print(\"Animal \");\n    }\n}\nclass Dog implements Animal {}\npublic class Test {\n    public static void main(String[] args) {\n        new Dog().sound();\n    }\n}",
+    "options": [
+      "Animal",
+      "Dog",
+      "Compilation Error",
+      "Runtime Error"
+    ],
+    "correctIndex": 0,
+    "explanation": "ინტერфейსს აქვს default მეთოდი. კლასი Dog ახორციელებს ამ ინტერფეისს და იყენებს ინტერფეისში განსაზღვრულ ნაგულისხმევ მეთოდს გადაფარვის გარეშე."
+  }
+]
